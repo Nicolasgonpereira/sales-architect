@@ -86,6 +86,11 @@ npx expo start
 4. Rodar no Android:
 Instale o aplicativo Expo Go no seu dispositivo físico e escaneie o QR code apresentado no terminal.
 
+Ou baixe o APK compilado na seção release do repositório.
+```bash
+https://github.com/Nicolasgonpereira/sales-architect/releases
+```
+
 ---
 
 ## 📊 Metodologia
