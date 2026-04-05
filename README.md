@@ -1,50 +1,114 @@
-# Welcome to your Expo app 👋
+# 📱 Sales Architect - Controle de Vendas Mobile (React Native)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 📌 Descrição do Projeto
 
-## Get started
+O **Sales Architect** é uma solução mobile robusta desenvolvida para Android utilizando **React Native**. O aplicativo foi projetado especificamente para auxiliar microempreendedores e trabalhadores autônomos no gerenciamento completo do seu fluxo comercial, desde o controle de estoque até a análise de rentabilidade.
 
-1. Install dependencies
+A aplicação foi desenvolvida como parte de uma Atividade de Extensão acadêmica, seguindo a metodologia de Aprendizagem Baseada em Projetos (ABP), buscando integrar conhecimentos teóricos com a resolução de um problema prático.
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+## 🎯 Objetivo
 
-   ```bash
-   npx expo start
-   ```
+Desenvolver um sistema profissional que elimine a necessidade de anotações manuais, permitindo:
+- **Gestão de Produtos:** Controle cadastro e edição de produtos com cadastro de fotos.
+- **Eficiência em Vendas:** Registro ágil de transações com cálculo automático de totais.
+- **Transparência Financeira:** Visualização clara de vendas realizadas, faturamentos e tendências de vendas baseada no histórico de vendas.
+- **Integridade de Dados:** Histórico completo de vendas, incluindo pedidos cancelados para auditoria.
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 👥 Público-alvo
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Trabalhadores autônomos que realizam vendas informais e não possuem sistemas digitais estruturados para controle de pedidos e vendas.
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 🧩 Funcionalidades
 
+- 📦 Cadastro de produtos
+- ✏️ Edição de produtos
+- 🧾 Registro de pedidos com seleção de produtos
+- 📋 Listagem de pedidos
+- 📊 Resumo de vendas do dia
+- 📅 Relatório mensal de vendas
+
+---
+
+## 🏗️ Estrutura do Aplicativo
+
+O sistema foi estruturado com base em padrões de interface focados em simplicidade e usabilidade:
+
+- **Dashboard (Tela inicial):** acesso rápido às funcionalidades
+- **CRUD:** gerenciamento de produtos e pedidos
+- **List-Detail:** seleção de produtos ao criar pedidos
+
+---
+
+## 📱 Telas do Sistema
+
+- Tela Inicial (Dashboard)
+- Gestão de Produtos
+- Cadastro/Edição de Produto
+- Cadastro de Pedido
+- Lista de Pedidos
+- Resumo do Dia
+- Relatório Mensal
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- React Native
+- Expo
+- TypeScript
+- SQLite
+
+---
+
+## ⚙️ Como Executar o Projeto
+
+1. Clonar o repositório:
 ```bash
-npm run reset-project
+git clone https://github.com/Nicolasgonpereira/sales-architect.git
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. Instalar dependências:
+```bash
+npm install
+```
 
-## Learn more
+3. Executar o projeto:
+```bash
+npx expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+4. Rodar no Android:
+Instale o aplicativo Expo Go no seu dispositivo físico e escaneie o QR code apresentado no terminal.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## 📊 Metodologia
 
-Join our community of developers creating universal apps.
+O projeto foi desenvolvido com base na Aprendizagem Baseada em Projetos (ABP), metodologia que propõe a resolução de problemas reais por meio da aplicação prática de conhecimentos acadêmicos.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+
+## 🔒 Privacidade e Dados
+
+Este projeto não utiliza dados reais de usuários.
+As informações apresentadas são fictícias ou anonimizadas, em conformidade com a Lei Geral de Proteção de Dados (LGPD).
+
+---
+
+## 📚 Contexto Acadêmico
+
+Este projeto foi desenvolvido como parte de uma Atividade de Extensão do curso, com o objetivo de aplicar conhecimentos de desenvolvimento mobile na criação de soluções tecnológicas voltadas à comunidade.
+
+---
+
+## 👨‍💻 Autor
+
+- **Nome:** Nicolas Gonçalves Pereira
+- **Curso:** Análise e Desenvolvimento de Sistemas
+- **Instituição:** Estácio
